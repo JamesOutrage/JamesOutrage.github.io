@@ -209,7 +209,6 @@ body {
     margin: 0;
   min-height: 100vh;
   background-color: #f0f0f0; /* запасной цвет, если картинка не загрузится */
-  background-image: url('img/back.jpg'); /* путь к твоей картинке */
   background-position: center;
   background-size: cover;       /* растянет картинку на весь блок, не искажая пропорции */
   background-repeat: no-repeat; /* чтобы картинка не «плиткой» шла по экрану */
